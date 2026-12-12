@@ -1,0 +1,29 @@
+{
+    "version":  "0.1.21",
+    "notes":  "Updates now come from several places, so they still arrive if one is blocked. VeeuMe also runs in the browser at veeu.me and can be installed from there; an installed copy opens even when the site can\u0027t be reached. Clearer wording in a few places.",
+    "pub_date":  "2026-12-12T08:18:54Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.21/VeeuMe-0.1.21-setup.exe",
+                                             "sha256":  "436593fc1550dd3dfa8fd143504f3ff5a5ad3cbb1d433cc632dbaec0ff593a46",
+                                             "size":  33808521,
+                                             "signature":  "ZTLR5qiYLyHRpNGoJoopXDl8LC8hoXGbhJAHlfvAlAyFGBAf8x0/1kelWC5/3n+H3iX+142DaHfCgQMBWxQ3Bw==",
+                                             "mirrors":  [
+                                                             "https://node.veeu.me/436593fc1550dd3dfa8fd143504f3ff5a5ad3cbb1d433cc632dbaec0ff593a46",
+                                                             "https://blossom.primal.net/436593fc1550dd3dfa8fd143504f3ff5a5ad3cbb1d433cc632dbaec0ff593a46",
+                                                             "https://nostr.download/436593fc1550dd3dfa8fd143504f3ff5a5ad3cbb1d433cc632dbaec0ff593a46"
+                                                         ]
+                                         },
+                      "android-arm64":  {
+                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.21/VeeuMe-0.1.21-android-arm64.apk",
+                                            "sha256":  "d7c13f059e8fd06bf802b8a091a5bc5bf60ebaf10e8de1c0e514f3d5bb40323f",
+                                            "size":  38576048,
+                                            "signature":  "guzgnMo2xY5BvZBsxDI1nHuj/NF4Nh71mnadefuuMH8+gHW5x8NmV4wIY3l6yBHb2jxGzcs7GcvulrkvfjpNAA==",
+                                            "mirrors":  [
+                                                            "https://node.veeu.me/d7c13f059e8fd06bf802b8a091a5bc5bf60ebaf10e8de1c0e514f3d5bb40323f",
+                                                            "https://blossom.primal.net/d7c13f059e8fd06bf802b8a091a5bc5bf60ebaf10e8de1c0e514f3d5bb40323f",
+                                                            "https://nostr.download/d7c13f059e8fd06bf802b8a091a5bc5bf60ebaf10e8de1c0e514f3d5bb40323f.zip"
+                                                        ]
+                                        }
+                  }
+}
