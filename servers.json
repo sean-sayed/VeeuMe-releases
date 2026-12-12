@@ -1,6 +1,7 @@
 {
-  "issued": 1797041161,
+  "issued": 1797044289,
   "relays": [
+    "wss://node.veeu.me",
     "wss://relay.primal.net",
     "wss://nos.lol",
     "wss://relay.snort.social",
@@ -13,11 +14,12 @@
     "wss://relay.coinos.io"
   ],
   "media": [
+    "https://node.veeu.me",
     "https://blossom.primal.net",
     "https://nostr.download",
     "https://cdn.nostrcheck.me",
     "https://nostr.media",
     "https://blossom.band"
   ],
-  "signature": "B2yJBp2atQBhSyyUeQ/LCohMo8Y09kgTWsXZFLTm/14bHaPM+Btd+OeoMbyynQ1s1lOva3/4DFCMyR81vmU9Ag=="
+  "signature": "COw/oPq4cjhCdGUAZ2ulzI8m2wREaUewRPuXw65r3rMT9xSrzlXLBJpCD3gLaQ4e+coFaVjOccBY1Cfi87P1Cw=="
 }
