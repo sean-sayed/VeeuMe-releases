@@ -1,28 +1,28 @@
 {
-    "version":  "0.1.22",
-    "notes":  "Fixed a freeze on Windows when choosing a video for a second upload. In the browser, signing in with a backup now takes under a second.",
-    "pub_date":  "2026-12-13T01:26:07Z",
+    "version":  "0.1.23",
+    "notes":  "In the browser, VeeuMe now starts much faster on phones and no longer freezes while loading videos.",
+    "pub_date":  "2026-12-13T03:34:42Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.22/VeeuMe-0.1.22-setup.exe",
-                                             "sha256":  "c26334a867adaeea4c05bba4842e42ac207fb79e675d52f90abd0571626ed6fe",
-                                             "size":  33803422,
-                                             "signature":  "nlhOvqN920tcL0SmY9pmbyqzA7CTRmut/kZ0F5OcQKpxi16H5L1GlOPasiSPW6uHRt/gvOGI6XhVloPlHHCyBQ==",
+                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.23/VeeuMe-0.1.23-setup.exe",
+                                             "sha256":  "42269875e0983182d64627635f86af5d7f7ea2319695ce34f6cfa742323bea73",
+                                             "size":  33806434,
+                                             "signature":  "uGT7IDKqCYaVpFXkmGSodqN0u7z7vEGp6U1j+sHrlcWnRc4p4l8w84DD8gbCANMIJDJxDczveWAynkIs4+OdAg==",
                                              "mirrors":  [
-                                                             "https://node.veeu.me/c26334a867adaeea4c05bba4842e42ac207fb79e675d52f90abd0571626ed6fe",
-                                                             "https://blossom.primal.net/c26334a867adaeea4c05bba4842e42ac207fb79e675d52f90abd0571626ed6fe",
-                                                             "https://nostr.download/c26334a867adaeea4c05bba4842e42ac207fb79e675d52f90abd0571626ed6fe"
+                                                             "https://node.veeu.me/42269875e0983182d64627635f86af5d7f7ea2319695ce34f6cfa742323bea73",
+                                                             "https://blossom.primal.net/42269875e0983182d64627635f86af5d7f7ea2319695ce34f6cfa742323bea73",
+                                                             "https://nostr.download/42269875e0983182d64627635f86af5d7f7ea2319695ce34f6cfa742323bea73"
                                                          ]
                                          },
                       "android-arm64":  {
-                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.22/VeeuMe-0.1.22-android-arm64.apk",
-                                            "sha256":  "e11a0c3fdf10a4976841f3038b368d4102a9bb8801ac462c5575e5b930160267",
+                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.23/VeeuMe-0.1.23-android-arm64.apk",
+                                            "sha256":  "8a9cfc9c72dea7bb6042f7253cba46cac5a105313ded36d041f420399938735b",
                                             "size":  38576048,
-                                            "signature":  "7WkZd1yyoAxPPq1Clbb0zIPLdVCX8wKTgRNrD7JN3zcqkTV2Y3wreB1KM1hf4B+/sWCmTFvDnwqLlgeArKXsCQ==",
+                                            "signature":  "1W75Jf423diA0KjP7ZFrGbO/J+kCrFPb1HI+WvKWdIIvuF+NRhHGT3NB+QK0nk24wpesbBvH/owLgcSIQG/9AQ==",
                                             "mirrors":  [
-                                                            "https://node.veeu.me/e11a0c3fdf10a4976841f3038b368d4102a9bb8801ac462c5575e5b930160267",
-                                                            "https://blossom.primal.net/e11a0c3fdf10a4976841f3038b368d4102a9bb8801ac462c5575e5b930160267",
-                                                            "https://nostr.download/e11a0c3fdf10a4976841f3038b368d4102a9bb8801ac462c5575e5b930160267.zip"
+                                                            "https://node.veeu.me/8a9cfc9c72dea7bb6042f7253cba46cac5a105313ded36d041f420399938735b",
+                                                            "https://blossom.primal.net/8a9cfc9c72dea7bb6042f7253cba46cac5a105313ded36d041f420399938735b",
+                                                            "https://nostr.download/8a9cfc9c72dea7bb6042f7253cba46cac5a105313ded36d041f420399938735b.zip"
                                                         ]
                                         }
                   }
