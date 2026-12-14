@@ -1,28 +1,28 @@
 {
-    "version":  "0.1.29",
-    "notes":  "Smaller Android app (about 38 MB instead of 68 MB): the speech engine for Auto captions downloads the first time you use it. Clearer message while Android installs an update.",
-    "pub_date":  "2026-12-14T05:43:11Z",
+    "version":  "0.1.30",
+    "notes":  "Swiping left on a video now brings the creator\u0027s profile in right away, following your finger, with the video moving alongside.",
+    "pub_date":  "2026-12-14T20:51:27Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.29/VeeuMe-0.1.29-setup.exe",
-                                             "sha256":  "5ea0dd2ab5b2b0f23e9e680d2729e1ec2643c52d07f0352007e43e07952e1b64",
-                                             "size":  40305681,
-                                             "signature":  "/xB0Bo6cMtZvCKxjFr1nU+QSUw1c6C3NyBR7EoLvkNgXrQHSc637gNX7XJAI59FdQi403Apvj7rAgQeOzEQXBw==",
+                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.30/VeeuMe-0.1.30-setup.exe",
+                                             "sha256":  "832719b40d78d45f3185a7a053ebe11c5f2dca3e567fe8b125002cc489203ad9",
+                                             "size":  40311208,
+                                             "signature":  "f6WuIzFfW8EBf5G8+F8BXQePHCsPXqO7KKibXcN0cviGLpc3WoasJRVk8W+BJzPOIRaklX/dYIkLHbYc9hNjAQ==",
                                              "mirrors":  [
-                                                             "https://node.veeu.me/5ea0dd2ab5b2b0f23e9e680d2729e1ec2643c52d07f0352007e43e07952e1b64",
-                                                             "https://blossom.primal.net/5ea0dd2ab5b2b0f23e9e680d2729e1ec2643c52d07f0352007e43e07952e1b64",
-                                                             "https://nostr.download/5ea0dd2ab5b2b0f23e9e680d2729e1ec2643c52d07f0352007e43e07952e1b64"
+                                                             "https://node.veeu.me/832719b40d78d45f3185a7a053ebe11c5f2dca3e567fe8b125002cc489203ad9",
+                                                             "https://blossom.primal.net/832719b40d78d45f3185a7a053ebe11c5f2dca3e567fe8b125002cc489203ad9",
+                                                             "https://nostr.download/832719b40d78d45f3185a7a053ebe11c5f2dca3e567fe8b125002cc489203ad9"
                                                          ]
                                          },
                       "android-arm64":  {
-                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.29/VeeuMe-0.1.29-android-arm64.apk",
-                                            "sha256":  "87bcb630c4e5801b56f1f7c4719f49a35fdf781106909847dfe9c35b9a6f61dc",
+                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.30/VeeuMe-0.1.30-android-arm64.apk",
+                                            "sha256":  "be9901fb45177d25ea28a78b1d9806e770a65141c4bcd302181bce44e4ce1439",
                                             "size":  39378579,
-                                            "signature":  "4DGeTWqGprwCIEkzgJpI/JpatQdYMXCKXaLYByw/yFmZYYptx8/0cF07/hJutUI2I3DfBgTCTAtHbvMLlm22DA==",
+                                            "signature":  "IRvv9fG4r8T169A6vItD89pHqTcOuwItwlEFql43ZGTHXGuYGj2zO3cf0irL7bJIxYm3P2OQKh8RWte9z7HbCA==",
                                             "mirrors":  [
-                                                            "https://node.veeu.me/87bcb630c4e5801b56f1f7c4719f49a35fdf781106909847dfe9c35b9a6f61dc",
-                                                            "https://blossom.primal.net/87bcb630c4e5801b56f1f7c4719f49a35fdf781106909847dfe9c35b9a6f61dc",
-                                                            "https://nostr.download/87bcb630c4e5801b56f1f7c4719f49a35fdf781106909847dfe9c35b9a6f61dc.zip"
+                                                            "https://node.veeu.me/be9901fb45177d25ea28a78b1d9806e770a65141c4bcd302181bce44e4ce1439",
+                                                            "https://blossom.primal.net/be9901fb45177d25ea28a78b1d9806e770a65141c4bcd302181bce44e4ce1439",
+                                                            "https://nostr.download/be9901fb45177d25ea28a78b1d9806e770a65141c4bcd302181bce44e4ce1439.zip"
                                                         ]
                                         }
                   }
