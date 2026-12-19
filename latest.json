@@ -1,28 +1,28 @@
 {
-    "version":  "0.1.34",
-    "notes":  "Reports are now private: only VeeuMe\u0027s safety team can read them. New reasons for child safety and for intimate images shared without consent. Videos and accounts our safety team hides stay out of your feeds; you can turn this off in Settings, under Safety. Also fixes private messages after switching accounts.",
-    "pub_date":  "2026-12-18T21:32:23Z",
+    "version":  "0.1.35",
+    "notes":  "VeeuMe opens much faster: videos are ready as soon as you open the app, while new ones load in the background. Videos also start sooner when a server is slow.",
+    "pub_date":  "2026-12-19T23:32:07Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.34/VeeuMe-0.1.34-setup.exe",
-                                             "sha256":  "0a03b4f4fa6f34ef6d42d123c46ca1d2fbc7cc408e4ed1f687189aaf46e2a4e0",
-                                             "size":  40338734,
-                                             "signature":  "ISqCPRie5hlYNV7py1p5W6jsZuCwFBBvZ7Wnsg5d6h9B9rwbWDgqAyJCTWvOPzGOhOoQAB/Rhw9Jep9StnTvDw==",
+                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.35/VeeuMe-0.1.35-setup.exe",
+                                             "sha256":  "6f9a24136b35184617f00cb513594d82f922afe3de9d781998dba22c407755e9",
+                                             "size":  40348893,
+                                             "signature":  "Tcc4BMGyHKAfsL+1fPoV7oGfcVevcmNHA/DH6NXuGYe6JIa1j/Lci8jZ5mtd+PMkOcwD0vd3WgKO9RCaMKSVBg==",
                                              "mirrors":  [
-                                                             "https://node.veeu.me/0a03b4f4fa6f34ef6d42d123c46ca1d2fbc7cc408e4ed1f687189aaf46e2a4e0",
-                                                             "https://blossom.primal.net/0a03b4f4fa6f34ef6d42d123c46ca1d2fbc7cc408e4ed1f687189aaf46e2a4e0",
-                                                             "https://nostr.download/0a03b4f4fa6f34ef6d42d123c46ca1d2fbc7cc408e4ed1f687189aaf46e2a4e0"
+                                                             "https://node.veeu.me/6f9a24136b35184617f00cb513594d82f922afe3de9d781998dba22c407755e9",
+                                                             "https://blossom.primal.net/6f9a24136b35184617f00cb513594d82f922afe3de9d781998dba22c407755e9",
+                                                             "https://nostr.download/6f9a24136b35184617f00cb513594d82f922afe3de9d781998dba22c407755e9"
                                                          ]
                                          },
                       "android-arm64":  {
-                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.34/VeeuMe-0.1.34-android-arm64.apk",
-                                            "sha256":  "1791c3fc10df3e78e41795f81bb92e05fe7cdbe644ed06b87daf22f4b8edd390",
-                                            "size":  39444231,
-                                            "signature":  "um9M58qfkSw6rcafZ/ElwmKYnyF3iRoJ+XqWLZjvOM2VaPM4NHLbjcfOqXBQ4DfkQjm2P8Q2MYhFszx4lQ/zCw==",
+                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.35/VeeuMe-0.1.35-android-arm64.apk",
+                                            "sha256":  "53aaee8d2ce9f8dad3e2866383780f22628ea9cc3d72bbd6cd1c3e37e2942bb9",
+                                            "size":  39509767,
+                                            "signature":  "StGv7wNUJkhTE45zg5YO01Yj1O4uRHZMDvk7oVJxsaRFd2FSfkZLSwQMaSz5TciSGsfzVCkHIj76ag+FXzzpCg==",
                                             "mirrors":  [
-                                                            "https://node.veeu.me/1791c3fc10df3e78e41795f81bb92e05fe7cdbe644ed06b87daf22f4b8edd390",
-                                                            "https://blossom.primal.net/1791c3fc10df3e78e41795f81bb92e05fe7cdbe644ed06b87daf22f4b8edd390",
-                                                            "https://nostr.download/1791c3fc10df3e78e41795f81bb92e05fe7cdbe644ed06b87daf22f4b8edd390.zip"
+                                                            "https://node.veeu.me/53aaee8d2ce9f8dad3e2866383780f22628ea9cc3d72bbd6cd1c3e37e2942bb9",
+                                                            "https://blossom.primal.net/53aaee8d2ce9f8dad3e2866383780f22628ea9cc3d72bbd6cd1c3e37e2942bb9",
+                                                            "https://nostr.download/53aaee8d2ce9f8dad3e2866383780f22628ea9cc3d72bbd6cd1c3e37e2942bb9.zip"
                                                         ]
                                         }
                   }
