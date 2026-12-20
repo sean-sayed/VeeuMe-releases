@@ -1,28 +1,28 @@
 {
-    "version":  "0.1.36",
-    "notes":  "Videos now fill the whole screen, with no black bars, and VeeuMe stays upright when you turn your phone. For You shows videos you\u0027ve already watched after the new ones, so there is always something to swipe to.",
-    "pub_date":  "2026-12-20T00:31:38Z",
+    "version":  "0.1.37",
+    "notes":  "The web app now fills your phone\u0027s whole screen: the browser\u0027s bars disappear when you touch VeeuMe. Installed on a computer, videos can also run behind the window\u0027s title bar. The buttons beside a video no longer overlap on short screens.",
+    "pub_date":  "2026-12-20T01:27:28Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.36/VeeuMe-0.1.36-setup.exe",
-                                             "sha256":  "22697d14baac054f362191601e8c8b9835e415ef06a87684056290ff0f3f02ff",
-                                             "size":  40356096,
-                                             "signature":  "ljHj/CiKjcEgYTjcKTPRvZsrOS9Pz1LoRlsQLO6Yws5LI+vjHlFdLdWYirCc7+040DoKriD4CXwZKJwb8d2VBg==",
+                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.37/VeeuMe-0.1.37-setup.exe",
+                                             "sha256":  "1d5615c75974da9dc4dc573ef2310506be2211529cad9bc1b106f96f4ae5f250",
+                                             "size":  40353047,
+                                             "signature":  "SrLWBrE2Oko1c6DPYM+bXEWLNseh+PCjz9bpYyXP5G2afyZuJp8WounJVA4MnSs5+ddoK25g1/7tRCTP/3bFAw==",
                                              "mirrors":  [
-                                                             "https://node.veeu.me/22697d14baac054f362191601e8c8b9835e415ef06a87684056290ff0f3f02ff",
-                                                             "https://blossom.primal.net/22697d14baac054f362191601e8c8b9835e415ef06a87684056290ff0f3f02ff",
-                                                             "https://nostr.download/22697d14baac054f362191601e8c8b9835e415ef06a87684056290ff0f3f02ff"
+                                                             "https://node.veeu.me/1d5615c75974da9dc4dc573ef2310506be2211529cad9bc1b106f96f4ae5f250",
+                                                             "https://blossom.primal.net/1d5615c75974da9dc4dc573ef2310506be2211529cad9bc1b106f96f4ae5f250",
+                                                             "https://nostr.download/1d5615c75974da9dc4dc573ef2310506be2211529cad9bc1b106f96f4ae5f250"
                                                          ]
                                          },
                       "android-arm64":  {
-                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.36/VeeuMe-0.1.36-android-arm64.apk",
-                                            "sha256":  "ae4cd7a18ee6f57da05ec5c48b4df937a028a6998760b871dda943d1a617d695",
+                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.37/VeeuMe-0.1.37-android-arm64.apk",
+                                            "sha256":  "aff04056454c47f9665e151b470840d9654b86238411b39c327fbd62d78d27ca",
                                             "size":  39509803,
-                                            "signature":  "/5etmJM7Z/8dVgEQjRGnZ88wu/uWnkIGzsE+XNFpFpMTWHZwuHrm0Sq+nv3Mpi5wiLj6g2CuNV1noQsij5mrAg==",
+                                            "signature":  "3gQAM+aCd6J/BNO7s7Fw1cvZEeWSw3gVsKjOiOc84e4dghT8iY9de//EfI2BOTj4mH4t2P0FhKu+rzi51nm+DQ==",
                                             "mirrors":  [
-                                                            "https://node.veeu.me/ae4cd7a18ee6f57da05ec5c48b4df937a028a6998760b871dda943d1a617d695",
-                                                            "https://blossom.primal.net/ae4cd7a18ee6f57da05ec5c48b4df937a028a6998760b871dda943d1a617d695",
-                                                            "https://nostr.download/ae4cd7a18ee6f57da05ec5c48b4df937a028a6998760b871dda943d1a617d695.zip"
+                                                            "https://node.veeu.me/aff04056454c47f9665e151b470840d9654b86238411b39c327fbd62d78d27ca",
+                                                            "https://blossom.primal.net/aff04056454c47f9665e151b470840d9654b86238411b39c327fbd62d78d27ca",
+                                                            "https://nostr.download/aff04056454c47f9665e151b470840d9654b86238411b39c327fbd62d78d27ca.zip"
                                                         ]
                                         }
                   }
