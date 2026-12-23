@@ -1,11 +1,10 @@
-# Tells the owner when VeeuMe's server goes down, and when it is back. Runs on GitHub's machines every
-# 10 minutes or so, in the public sean-sayed/VeeuMe-releases (free there); this file is kept in VeeuMe's
+# Tells the owner when VeeuMe's server goes down, and when it is back. Runs on GitHub's machines, every
+# 10 minutes at best, in the public sean-sayed/VeeuMe-releases (free there); this file is kept in VeeuMe's
 # own repository, tools/watch/watch.yml, and put there by tools\publish-watch.ps1.
 # Down (three tries in about a minute): an issue is opened and the run fails, and GitHub emails both.
 # Nothing more until all is well again: then the issue is closed, with another email.
-# Each check that finds the servers working also tells Healthchecks.io (the repository's secret VEEUME,
-# a check's ping address). When that stops for an hour, because of an outage or because GitHub no longer runs
-# this, Healthchecks.io emails the owner.
+# A second look, from outside: GitHub starts it late, sometimes hours apart (seen 2026-12-23), so it tells
+# Healthchecks.io nothing. The server does that itself every 5 minutes (deploy/windows-watch).
 name: Watch the server
 on:
   schedule:
@@ -32,7 +31,6 @@ jobs:
           OWNER: ${{ github.repository_owner }}
           PRETEND: ${{ inputs.pretend_down }}
           LABEL: server-down
-          HEARTBEAT_URL: ${{ secrets.VEEUME }}
         run: |
           # name | address | what the answer must contain
           checks='The website|https://veeu.me/version.json|"veeume"
@@ -60,12 +58,6 @@ jobs:
             [ -z "$down" ] && break
             [ $try -lt 3 ] && sleep 25
           done
-
-          if [ -z "$down" ] && [ -n "$HEARTBEAT_URL" ]; then
-            # The address stays out of the log, which anyone can read.
-            if curl -fsS -m 15 --retry 3 -o /dev/null "$HEARTBEAT_URL" 2>/dev/null; then echo 'Heartbeat sent.'
-            else echo '::warning::Healthchecks.io did not take the heartbeat.'; fi
-          fi
 
           # The certificates renew themselves; ten days left means that stopped working.
           for host in veeu.me node.veeu.me; do
