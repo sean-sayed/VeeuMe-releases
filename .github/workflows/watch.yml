@@ -3,7 +3,7 @@
 # own repository, tools/watch/watch.yml, and put there by tools\publish-watch.ps1.
 # Down (three tries in about a minute): an issue is opened and the run fails, and GitHub emails both.
 # Nothing more until all is well again: then the issue is closed, with another email.
-# Each check that finds the servers working also tells Healthchecks.io (the repository's secret HEARTBEAT_URL,
+# Each check that finds the servers working also tells Healthchecks.io (the repository's secret VEEUME,
 # a check's ping address). When that stops for an hour, because of an outage or because GitHub no longer runs
 # this, Healthchecks.io emails the owner.
 name: Watch the server
@@ -32,7 +32,7 @@ jobs:
           OWNER: ${{ github.repository_owner }}
           PRETEND: ${{ inputs.pretend_down }}
           LABEL: server-down
-          HEARTBEAT_URL: ${{ secrets.HEARTBEAT_URL }}
+          HEARTBEAT_URL: ${{ secrets.VEEUME }}
         run: |
           # name | address | what the answer must contain
           checks='The website|https://veeu.me/version.json|"veeume"
