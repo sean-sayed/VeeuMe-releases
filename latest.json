@@ -1,28 +1,28 @@
 {
-    "version":  "0.1.65",
-    "notes":  "Faster answers to urgent reports: the phone of the people who review reports now tells them when one can\u0027t wait.",
-    "pub_date":  "2026-12-23T22:40:06Z",
+    "version":  "0.1.66",
+    "notes":  "On Windows, tapping a notification now brings VeeuMe to the front. The people who review reports are told about urgent ones on Windows too.",
+    "pub_date":  "2026-12-23T23:12:31Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.65/VeeuMe-0.1.65-setup.exe",
-                                             "sha256":  "bc72c0deae66d5e8cfdac4c2d1b7dbacb80ef546b3b53fc8a6f8d982d24121bb",
-                                             "size":  40622031,
-                                             "signature":  "tau3/QqiC0/Sn9BlVMrb8Htj79LZd3xarvoIMlixBuK/4alHGDaSewJD+LHM6kSsdRcCKkRLO6ZgcoDZWNL7DA==",
+                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.66/VeeuMe-0.1.66-setup.exe",
+                                             "sha256":  "d8e15ee1c9ed9b358d44b3740c5cac5d92d57604f0dde6ded25090bdb6df0f11",
+                                             "size":  40622734,
+                                             "signature":  "ETdAdWLpBYf9wcx9ljWgBkbgq0ErQ39Q4rcMHqhmMMcfYOl4z36SpnyLDEEDNyikgZx09k3moSCeesiGTZDXBA==",
                                              "mirrors":  [
-                                                             "https://node.veeu.me/bc72c0deae66d5e8cfdac4c2d1b7dbacb80ef546b3b53fc8a6f8d982d24121bb",
-                                                             "https://blossom.primal.net/bc72c0deae66d5e8cfdac4c2d1b7dbacb80ef546b3b53fc8a6f8d982d24121bb",
-                                                             "https://nostr.download/bc72c0deae66d5e8cfdac4c2d1b7dbacb80ef546b3b53fc8a6f8d982d24121bb"
+                                                             "https://node.veeu.me/d8e15ee1c9ed9b358d44b3740c5cac5d92d57604f0dde6ded25090bdb6df0f11",
+                                                             "https://blossom.primal.net/d8e15ee1c9ed9b358d44b3740c5cac5d92d57604f0dde6ded25090bdb6df0f11",
+                                                             "https://nostr.download/d8e15ee1c9ed9b358d44b3740c5cac5d92d57604f0dde6ded25090bdb6df0f11"
                                                          ]
                                          },
                       "android-arm64":  {
-                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.65/VeeuMe-0.1.65-android-arm64.apk",
-                                            "sha256":  "839e630c62ea5000f32d807531db6a9385374c5811810ab92e3371a6f263d824",
-                                            "size":  41186182,
-                                            "signature":  "4HhxYs9qmOYViv321zDRxF7vmY3aaZKV06erdE0e3YnlCoq0oQ06Q/jRm1h1qyAgxshP/pNn7jVvha6oxYj8Bw==",
+                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.66/VeeuMe-0.1.66-android-arm64.apk",
+                                            "sha256":  "f93f49c202f1740715ca1c232e11f92076cd4de7402621f52c6ad0519bdce009",
+                                            "size":  41186178,
+                                            "signature":  "KcS/Bil8Z9jEhGvBBnYhn0eXg3tOaJggaWmH5Fr/56Xi2NHBvkdIujgl37ZJBmLcYYRcFe9lCCLkXYfWPdjABQ==",
                                             "mirrors":  [
-                                                            "https://node.veeu.me/839e630c62ea5000f32d807531db6a9385374c5811810ab92e3371a6f263d824",
-                                                            "https://blossom.primal.net/839e630c62ea5000f32d807531db6a9385374c5811810ab92e3371a6f263d824",
-                                                            "https://nostr.download/839e630c62ea5000f32d807531db6a9385374c5811810ab92e3371a6f263d824.zip"
+                                                            "https://node.veeu.me/f93f49c202f1740715ca1c232e11f92076cd4de7402621f52c6ad0519bdce009",
+                                                            "https://blossom.primal.net/f93f49c202f1740715ca1c232e11f92076cd4de7402621f52c6ad0519bdce009",
+                                                            "https://nostr.download/f93f49c202f1740715ca1c232e11f92076cd4de7402621f52c6ad0519bdce009.zip"
                                                         ]
                                         }
                   }
