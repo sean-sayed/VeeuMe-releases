@@ -1,0 +1,81 @@
+# Tells the owner when VeeuMe's server goes down, and when it is back. Runs on GitHub's machines every
+# 10 minutes or so, in the public sean-sayed/VeeuMe-releases (free there); this file is kept in VeeuMe's
+# own repository, tools/watch/watch.yml, and put there by tools\publish-watch.ps1.
+# Down (three tries in about a minute): an issue is opened and the run fails, and GitHub emails both.
+# Nothing more until all is well again: then the issue is closed, with another email.
+name: Watch the server
+on:
+  schedule:
+    - cron: '3-59/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      pretend_down:
+        description: Pretend the server is down, to try the alert
+        type: boolean
+        default: false
+permissions:
+  issues: write
+concurrency: watch
+jobs:
+  watch:
+    name: VeeuMe server
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Look, and tell when it changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+          PRETEND: ${{ inputs.pretend_down }}
+          LABEL: server-down
+        run: |
+          # name | address | what the answer must contain
+          checks='The website|https://veeu.me/version.json|"veeume"
+          Usernames and link previews|https://veeu.me/health|ok
+          The video server|https://node.veeu.me/|VeeuMe'
+          if [ "$PRETEND" = true ]; then checks="$checks
+          A test (nothing is wrong)|https://down.invalid/|x"; fi
+
+          look() {
+            while IFS='|' read -r name url want; do
+              body=$(curl -sS -m 20 -H 'Accept: application/nostr+json, */*' -w '\n%{http_code}' "$url" 2>&1)
+              code=${body##*$'\n'}
+              if [ "$code" != 200 ] || ! grep -q -- "$want" <<<"$body"; then
+                case $code in
+                  000) why="doesn't answer: $(head -1 <<<"$body" | cut -c1-150)" ;;
+                  200) why='answers, but with something else' ;;
+                  *) why="answers with error $code" ;;
+                esac
+                echo "- $name ($url) $why"
+              fi
+            done < <(sed 's/^ *//' <<<"$checks")
+          }
+          for try in 1 2 3; do
+            down=$(look)
+            [ -z "$down" ] && break
+            [ $try -lt 3 ] && sleep 25
+          done
+
+          # The certificates renew themselves; ten days left means that stopped working.
+          for host in veeu.me node.veeu.me; do
+            cert=$(timeout 20 openssl s_client -connect "$host:443" -servername "$host" </dev/null 2>/dev/null | openssl x509 2>/dev/null) || continue
+            if ! openssl x509 -checkend 864000 -noout <<<"$cert" >/dev/null; then
+              down="$down${down:+$'\n'}- The security certificate of $host $(openssl x509 -enddate -noout <<<"$cert" | sed 's/notAfter=/runs out on /'). After that, browsers and VeeuMe refuse to connect."
+            fi
+          done
+
+          open=$(gh issue list --label "$LABEL" --state open --json number --jq '.[0].number // empty') || exit 1
+          if [ -n "$down" ]; then
+            printf '%s\n' "$down" | tee -a "$GITHUB_STEP_SUMMARY"
+            if [ -n "$open" ]; then echo "Already told: issue $open"; exit 0; fi
+            gh label create "$LABEL" --color d73a4a --description 'Opened by the server watch' 2>/dev/null || true
+            printf '@%s\n\n%s\n\nLooked three times, at %s UTC.\n\nOn the server, look whether it is running, then the services: `Get-Service VeeuMe*, W3SVC`. This closes by itself when all is well again.\n' \
+              "$OWNER" "$down" "$(date -u '+%H:%M on %B %-d')" > body.md
+            gh issue create --title "VeeuMe's server needs a look" --label "$LABEL" --assignee "$OWNER" --body-file body.md
+            exit 1
+          fi
+          echo 'All is well.' | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ -n "$open" ]; then
+            gh issue close "$open" --comment "@$OWNER All is well again since about $(date -u '+%H:%M on %B %-d') UTC."
+          fi
