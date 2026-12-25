@@ -1,28 +1,28 @@
 {
-    "version":  "0.1.83",
-    "notes":  "Hashtag pages show only videos with that hashtag.",
-    "pub_date":  "2026-12-25T21:53:06Z",
+    "version":  "0.1.84",
+    "notes":  "You can change your profile picture on the website again. Slightly smaller icons over the video.",
+    "pub_date":  "2026-12-25T22:29:21Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.83/VeeuMe-0.1.83-setup.exe",
-                                             "sha256":  "81c4494ab981419ce26794c6a03cf08612ca69b407f5de9b31a6cc280c7bf37f",
-                                             "size":  40681022,
-                                             "signature":  "I62JHsvNGqlDQtkI/aSM+4NMO/yKMjwbFcRBwdKrsC1tm98rEAy/DyIA2LTsOsqNBdPj2gCplDCwWFiuo5YYAg==",
+                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.84/VeeuMe-0.1.84-setup.exe",
+                                             "sha256":  "6eff7879f44b7042bed82c078cc60647bf01f2a51d7c4a483c90a6233dbeea98",
+                                             "size":  40694787,
+                                             "signature":  "4HRSlPAzGslvbtSWFarXMgLZiDaOdhKmyj3UPap3zQqcCSy+r+xAWhV49oKBSNac2ELApHWZAKcxaCSRfIq+Dw==",
                                              "mirrors":  [
-                                                             "https://node.veeu.me/81c4494ab981419ce26794c6a03cf08612ca69b407f5de9b31a6cc280c7bf37f",
-                                                             "https://blossom.primal.net/81c4494ab981419ce26794c6a03cf08612ca69b407f5de9b31a6cc280c7bf37f",
-                                                             "https://nostr.download/81c4494ab981419ce26794c6a03cf08612ca69b407f5de9b31a6cc280c7bf37f"
+                                                             "https://node.veeu.me/6eff7879f44b7042bed82c078cc60647bf01f2a51d7c4a483c90a6233dbeea98",
+                                                             "https://blossom.primal.net/6eff7879f44b7042bed82c078cc60647bf01f2a51d7c4a483c90a6233dbeea98",
+                                                             "https://nostr.download/6eff7879f44b7042bed82c078cc60647bf01f2a51d7c4a483c90a6233dbeea98"
                                                          ]
                                          },
                       "android-arm64":  {
-                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.83/VeeuMe-0.1.83-android-arm64.apk",
-                                            "sha256":  "ee18b9c9823bbf6052790e1eb73ef3fd6ad970a9166116767857341ac63bd72a",
+                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.84/VeeuMe-0.1.84-android-arm64.apk",
+                                            "sha256":  "9a0d46f53910ba93c589eb1f5f25905339f094eb8668b11f5becfb86d09eaf99",
                                             "size":  41515122,
-                                            "signature":  "G2o5mura/8pv3TIU+6NHjWD1QI0NPPbxEcUnKQSX131ZLuoAk0SfPQ5FNDoJhX42eDhGet5nP/0f2IjtZoUBCA==",
+                                            "signature":  "aGI/RESEihFwuhsJCbSx3VtPllNj6rpvdU7McWwg2AVmhiUiryQsiibdnn1QuCNQz3CILyTyUIjOBAwZcpNnCw==",
                                             "mirrors":  [
-                                                            "https://node.veeu.me/ee18b9c9823bbf6052790e1eb73ef3fd6ad970a9166116767857341ac63bd72a",
-                                                            "https://blossom.primal.net/ee18b9c9823bbf6052790e1eb73ef3fd6ad970a9166116767857341ac63bd72a",
-                                                            "https://nostr.download/ee18b9c9823bbf6052790e1eb73ef3fd6ad970a9166116767857341ac63bd72a.zip"
+                                                            "https://node.veeu.me/9a0d46f53910ba93c589eb1f5f25905339f094eb8668b11f5becfb86d09eaf99",
+                                                            "https://blossom.primal.net/9a0d46f53910ba93c589eb1f5f25905339f094eb8668b11f5becfb86d09eaf99",
+                                                            "https://nostr.download/9a0d46f53910ba93c589eb1f5f25905339f094eb8668b11f5becfb86d09eaf99.zip"
                                                         ]
                                         }
                   }
