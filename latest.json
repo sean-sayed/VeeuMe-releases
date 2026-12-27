@@ -1,29 +1,29 @@
 {
-  "version": "0.7.2",
-  "notes": "VeeuMe for Android is rebuilt from the ground up for smoother swiping, with the same screens and features. Your accounts, drafts and settings come along. It needs Android 8 or newer; back up your account first (Settings, Backup and recovery). Windows is unchanged.",
-  "pub_date": "2026-12-27T08:16:52Z",
-  "platforms": {
-    "windows-x86_64": {
-      "url": "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.7.2/VeeuMe-0.7.2-setup.exe",
-      "sha256": "34ac5840030f2773fbb46bceefa5dc2ed02d0a3f5794d5e4e221732e9cdff4e3",
-      "size": 40666032,
-      "signature": "DMA2hoYDum/oegXyrGYK7hZwjzAkXjkuJK7bxmkYYtOOqHef0TVbHWhqzMV1/YbVvzAdAONbyzNMf66t4JthBQ==",
-      "mirrors": [
-        "https://node.veeu.me/34ac5840030f2773fbb46bceefa5dc2ed02d0a3f5794d5e4e221732e9cdff4e3",
-        "https://blossom.primal.net/34ac5840030f2773fbb46bceefa5dc2ed02d0a3f5794d5e4e221732e9cdff4e3",
-        "https://nostr.download/34ac5840030f2773fbb46bceefa5dc2ed02d0a3f5794d5e4e221732e9cdff4e3"
-      ]
-    },
-    "android-arm64": {
-      "url": "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.7.2/VeeuMe-0.7.2-android-arm64.apk",
-      "sha256": "d60113c85ed2b804dd87737a59f74249832313b8a476da9115ddc888be447194",
-      "size": 6865796,
-      "signature": "PQsug7it6VlSEv0K9Wzpw+cPF0Wy5rQYUsV58AoAHpzKJHg4YvKXktRvE2PToprO8rUfQ6pNfbICEyPYAsuIBQ==",
-      "mirrors": [
-        "https://node.veeu.me/d60113c85ed2b804dd87737a59f74249832313b8a476da9115ddc888be447194",
-        "https://blossom.primal.net/d60113c85ed2b804dd87737a59f74249832313b8a476da9115ddc888be447194",
-        "https://nostr.download/d60113c85ed2b804dd87737a59f74249832313b8a476da9115ddc888be447194.zip"
-      ]
-    }
-  }
+    "version":  "0.7.4",
+    "notes":  "New: a VeeuMe PIN on Android and Windows, separate from the one of your phone or computer. Turn it on in Settings, Backup and recovery: VeeuMe then asks for it before your accounts can be backed up, used on another device or set up for recovery. Accounts that review reports need it. Back up your account first: only a backup can replace a forgotten PIN.",
+    "pub_date":  "2026-12-27T22:18:37Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.7.4/VeeuMe-0.7.4-setup.exe",
+                                             "sha256":  "e4ddf4fbdb7f80561adf2e2b6c125fc27bab964b0a4d54d3c72a29f4e3aa334c",
+                                             "size":  40720773,
+                                             "signature":  "F8VxId0BewLn13bL713zDTQyQsEct1hx+V0nXUX11EzISPUR3WmIY6AhA3nASUkB+eBfg+5AZLJ2gvWaTYHGAQ==",
+                                             "mirrors":  [
+                                                             "https://node.veeu.me/e4ddf4fbdb7f80561adf2e2b6c125fc27bab964b0a4d54d3c72a29f4e3aa334c",
+                                                             "https://blossom.primal.net/e4ddf4fbdb7f80561adf2e2b6c125fc27bab964b0a4d54d3c72a29f4e3aa334c",
+                                                             "https://nostr.download/e4ddf4fbdb7f80561adf2e2b6c125fc27bab964b0a4d54d3c72a29f4e3aa334c"
+                                                         ]
+                                         },
+                      "android-arm64":  {
+                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.7.4/VeeuMe-0.7.4-android-arm64.apk",
+                                            "sha256":  "5af95fa538fa4babdfa306ef847ff059cf5c2313349084aeaf52574cd0f23459",
+                                            "size":  6882180,
+                                            "signature":  "GaBsWgKSpMN184+Ugf0G7yChQcvubRcUyxcbbPM3hoNT/JiYMs7pQ9KEN+3SgAG0uH39nCCck9F7IlzPn3CfDA==",
+                                            "mirrors":  [
+                                                            "https://node.veeu.me/5af95fa538fa4babdfa306ef847ff059cf5c2313349084aeaf52574cd0f23459",
+                                                            "https://blossom.primal.net/5af95fa538fa4babdfa306ef847ff059cf5c2313349084aeaf52574cd0f23459",
+                                                            "https://nostr.download/5af95fa538fa4babdfa306ef847ff059cf5c2313349084aeaf52574cd0f23459.zip"
+                                                        ]
+                                        }
+                  }
 }
