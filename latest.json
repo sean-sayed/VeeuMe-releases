@@ -1,29 +1,29 @@
 {
-    "version":  "0.1.87",
-    "notes":  "Use your account on another device: Settings, Backup and recovery, Use on another device shows a code to scan or type. Save your backup as a file or email it to yourself. People to follow in Discover and Following. Invite friends from your profile.",
-    "pub_date":  "2026-12-26T04:21:07Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.87/VeeuMe-0.1.87-setup.exe",
-                                             "sha256":  "3c3d8252a454ec75efaf354aa2a42a09804c9502937dc8d81b9de623fa0ae951",
-                                             "size":  40714601,
-                                             "signature":  "GBDM70BUP7QSqSV3PRnfMg+TbOTxGBJ5t6hEr8FOsYG8AqwOnNx7AaNI7dpFV8yyzXczlQ/xlqdJ7UL5FNInCg==",
-                                             "mirrors":  [
-                                                             "https://node.veeu.me/3c3d8252a454ec75efaf354aa2a42a09804c9502937dc8d81b9de623fa0ae951",
-                                                             "https://blossom.primal.net/3c3d8252a454ec75efaf354aa2a42a09804c9502937dc8d81b9de623fa0ae951",
-                                                             "https://nostr.download/3c3d8252a454ec75efaf354aa2a42a09804c9502937dc8d81b9de623fa0ae951"
-                                                         ]
-                                         },
-                      "android-arm64":  {
-                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.1.87/VeeuMe-0.1.87-android-arm64.apk",
-                                            "sha256":  "57fe1da805760b6e413fd31c3c63e00ac14bbe086ede812e32ba72dba0304bce",
-                                            "size":  41580986,
-                                            "signature":  "13PqmGKYACORfms3ZH6Dc/osj/NHMw3VbtEx3LVa7136LUWcbJxXtvnswKHZfUAq/TQhKi0RPDPI9SMLzs24Cw==",
-                                            "mirrors":  [
-                                                            "https://node.veeu.me/57fe1da805760b6e413fd31c3c63e00ac14bbe086ede812e32ba72dba0304bce",
-                                                            "https://blossom.primal.net/57fe1da805760b6e413fd31c3c63e00ac14bbe086ede812e32ba72dba0304bce",
-                                                            "https://nostr.download/57fe1da805760b6e413fd31c3c63e00ac14bbe086ede812e32ba72dba0304bce.zip"
-                                                        ]
-                                        }
-                  }
+  "version": "0.7.2",
+  "notes": "VeeuMe for Android is rebuilt from the ground up for smoother swiping, with the same screens and features. Your accounts, drafts and settings come along. It needs Android 8 or newer; back up your account first (Settings, Backup and recovery). Windows is unchanged.",
+  "pub_date": "2026-12-27T08:16:52Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.7.2/VeeuMe-0.7.2-setup.exe",
+      "sha256": "34ac5840030f2773fbb46bceefa5dc2ed02d0a3f5794d5e4e221732e9cdff4e3",
+      "size": 40666032,
+      "signature": "DMA2hoYDum/oegXyrGYK7hZwjzAkXjkuJK7bxmkYYtOOqHef0TVbHWhqzMV1/YbVvzAdAONbyzNMf66t4JthBQ==",
+      "mirrors": [
+        "https://node.veeu.me/34ac5840030f2773fbb46bceefa5dc2ed02d0a3f5794d5e4e221732e9cdff4e3",
+        "https://blossom.primal.net/34ac5840030f2773fbb46bceefa5dc2ed02d0a3f5794d5e4e221732e9cdff4e3",
+        "https://nostr.download/34ac5840030f2773fbb46bceefa5dc2ed02d0a3f5794d5e4e221732e9cdff4e3"
+      ]
+    },
+    "android-arm64": {
+      "url": "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.7.2/VeeuMe-0.7.2-android-arm64.apk",
+      "sha256": "d60113c85ed2b804dd87737a59f74249832313b8a476da9115ddc888be447194",
+      "size": 6865796,
+      "signature": "PQsug7it6VlSEv0K9Wzpw+cPF0Wy5rQYUsV58AoAHpzKJHg4YvKXktRvE2PToprO8rUfQ6pNfbICEyPYAsuIBQ==",
+      "mirrors": [
+        "https://node.veeu.me/d60113c85ed2b804dd87737a59f74249832313b8a476da9115ddc888be447194",
+        "https://blossom.primal.net/d60113c85ed2b804dd87737a59f74249832313b8a476da9115ddc888be447194",
+        "https://nostr.download/d60113c85ed2b804dd87737a59f74249832313b8a476da9115ddc888be447194.zip"
+      ]
+    }
+  }
 }
