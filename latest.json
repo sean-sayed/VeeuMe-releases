@@ -1,28 +1,28 @@
 {
-    "version":  "0.7.7",
-    "notes":  "Watch history: find a video again that you watched. Recent searches in Discover. Hidden words: leave out videos and comments with words you choose. Choose who can comment on your videos. Free up space, Report a problem, and your privacy in plain words.",
-    "pub_date":  "2026-12-29T21:56:00Z",
+    "version":  "0.7.9",
+    "notes":  "- For You no longer opens the same way each time: videos you have watched come back with the one watched longest ago first, a little mixed at every start\n- The same creator doesn\u0027t come twice in a row among them, where possible\n- New videos still come first",
+    "pub_date":  "2026-12-30T03:36:41Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.7.7/VeeuMe-0.7.7-setup.exe",
-                                             "sha256":  "8a877b9466e54483bc078dd6bc952c8eaea364232760c278a213cb17de7311f4",
-                                             "size":  40750514,
-                                             "signature":  "rin65B3hmK2/mzCoX7C6APE/Hit9qowZfetPyWkghZ9uDfIa4amT00Id9c94YQ8eGO0Xwljjn3IDqmarciZbCg==",
+                                             "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.7.9/VeeuMe-0.7.9-setup.exe",
+                                             "sha256":  "164c64b9636f56d31f408d903329d13057c76b300d4e316273f8ce353bfb5e3e",
+                                             "size":  40752463,
+                                             "signature":  "cfS0iEz6CdlELyK9ad3ht4ciwmXckJcghQ3ut3hKexvFPMjt2/pS/TrBv2jnC1YIl/n6JrWK7VS9hZoSNS/ZDQ==",
                                              "mirrors":  [
-                                                             "https://node.veeu.me/8a877b9466e54483bc078dd6bc952c8eaea364232760c278a213cb17de7311f4",
-                                                             "https://blossom.primal.net/8a877b9466e54483bc078dd6bc952c8eaea364232760c278a213cb17de7311f4",
-                                                             "https://nostr.download/8a877b9466e54483bc078dd6bc952c8eaea364232760c278a213cb17de7311f4"
+                                                             "https://node.veeu.me/164c64b9636f56d31f408d903329d13057c76b300d4e316273f8ce353bfb5e3e",
+                                                             "https://blossom.primal.net/164c64b9636f56d31f408d903329d13057c76b300d4e316273f8ce353bfb5e3e",
+                                                             "https://nostr.download/164c64b9636f56d31f408d903329d13057c76b300d4e316273f8ce353bfb5e3e"
                                                          ]
                                          },
                       "android-arm64":  {
-                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.7.7/VeeuMe-0.7.7-android-arm64.apk",
-                                            "sha256":  "25513af3d697a2e893c91532002e7801ca2defd24d26b92eb28ca9642ace5cb3",
+                                            "url":  "https://github.com/sean-sayed/VeeuMe-releases/releases/download/v0.7.9/VeeuMe-0.7.9-android-arm64.apk",
+                                            "sha256":  "4d3b7538b85be64c1d140c54c83b7e07802fea24ed2b0e8c9e5adc06e96d8263",
                                             "size":  6898564,
-                                            "signature":  "seMYL17rqQHbGyZTg1VqpQsy6o59qrHGDIO76KcFA3FQgfZEIFv8Jixoz6fAHxzhm7J/zXGJG2mg0Xqkn5vPCw==",
+                                            "signature":  "ZKTQdG+N9wFUqfnLgwBzFPQMORMhdywysXu59g0GxNBHyHLt8mNtXUGp2Nqm90GpLMNPVH9dDgf0T3nh4xNaBA==",
                                             "mirrors":  [
-                                                            "https://node.veeu.me/25513af3d697a2e893c91532002e7801ca2defd24d26b92eb28ca9642ace5cb3",
-                                                            "https://blossom.primal.net/25513af3d697a2e893c91532002e7801ca2defd24d26b92eb28ca9642ace5cb3",
-                                                            "https://nostr.download/25513af3d697a2e893c91532002e7801ca2defd24d26b92eb28ca9642ace5cb3.zip"
+                                                            "https://node.veeu.me/4d3b7538b85be64c1d140c54c83b7e07802fea24ed2b0e8c9e5adc06e96d8263",
+                                                            "https://blossom.primal.net/4d3b7538b85be64c1d140c54c83b7e07802fea24ed2b0e8c9e5adc06e96d8263",
+                                                            "https://nostr.download/4d3b7538b85be64c1d140c54c83b7e07802fea24ed2b0e8c9e5adc06e96d8263.zip"
                                                         ]
                                         }
                   }
